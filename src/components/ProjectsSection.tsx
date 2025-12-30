@@ -9,8 +9,8 @@ const projects = [
     description:
       "Full-stack platform connecting farmers directly with buyers. Features crop listing, order management, and secure transactions.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    demoLink: "#",
-    sourceLink: "#",
+    // demoLink: "#",
+    // sourceLink: "#",
     gradient: "from-emerald-500/20 to-teal-500/20",
   },
   {
@@ -18,8 +18,8 @@ const projects = [
     description:
       "Responsive food delivery platform with real-time order tracking, authentication, cart system, and order management.",
     tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    frontendLink: "#",
-    backendLink: "#",
+    // frontendLink: "#",
+    // backendLink: "#",
     gradient: "from-orange-500/20 to-red-500/20",
   },
   {
@@ -27,8 +27,8 @@ const projects = [
     description:
       "Real-time chat application using Socket.IO with JWT authentication and secure login functionality.",
     tech: ["MERN Stack", "Socket.IO", "JWT"],
-    frontendLink: "#",
-    backendLink: "#",
+    // frontendLink: "#",
+    // backendLink: "#",
     gradient: "from-blue-500/20 to-purple-500/20",
   },
 ];
@@ -77,7 +77,7 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
           </div>
 
           {/* Buttons */}
-          <div className="flex gap-3">
+          {/* <div className="flex gap-3">
             {project.demoLink && (
               <Button size="sm" asChild>
                 <a href={project.demoLink} target="_blank" rel="noopener noreferrer">
@@ -110,7 +110,7 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
                 </a>
               </Button>
             )}
-          </div>
+          </div> */}
         </div>
       </div>
     </motion.div>
@@ -124,7 +124,7 @@ const ProjectsSection = () => {
   return (
     <section id="projects" className="py-24 md:py-32 relative">
       <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/10 to-background" />
-      
+
       <div className="container mx-auto px-6 relative z-10" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}

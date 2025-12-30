@@ -17,7 +17,7 @@ const AboutSection = () => {
   return (
     <section id="about" className="py-24 md:py-32 relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/20 to-background" />
-      
+
       <div className="container mx-auto px-6 relative z-10" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -39,14 +39,14 @@ const AboutSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              I am an aspiring Full Stack Developer with strong hands-on experience in building 
+              I am an aspiring Full Stack Developer with strong hands-on experience in building
               scalable web applications using modern technologies like{" "}
-              <span className="text-foreground font-medium">React, Node.js, Express, and MongoDB</span>. 
+              <span className="text-foreground font-medium">React, Node.js, Express, and MongoDB</span>.
               I enjoy solving real-world problems and creating responsive, user-centric digital experiences.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Currently pursuing my B.Tech in Computer Science, I combine academic knowledge with 
-              practical experience to deliver high-quality solutions. My goal is to contribute to 
+              Recently i graduated in B.Tech in Computer Science, I combine academic knowledge with
+              practical experience to deliver high-quality solutions. My goal is to contribute to
               innovative projects that make a meaningful impact.
             </p>
           </motion.div>
